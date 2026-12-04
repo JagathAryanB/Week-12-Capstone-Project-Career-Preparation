@@ -1,0 +1,4 @@
+# Production-oriented stack compose definition (mirrors root docker-compose.yml)
+include:
+  - ../docker-compose.yml
+
